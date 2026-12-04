@@ -1,0 +1,1 @@
+python3 ai_detection/main.py --via1 videos/1.mp4 --via2 videos/2.mp4
